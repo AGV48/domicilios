@@ -1,0 +1,287 @@
+/* ----------------------------------------------------
+   ESTILOS GENERALES
+---------------------------------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #eef2f6;
+    color: #2e2e2e;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: color .2s ease;
+}
+
+a:hover {
+    color: #1e40af;
+}
+
+/* ----------------------------------------------------
+   HEADER
+---------------------------------------------------- */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 20px;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #111827;
+    font-weight: 700;
+}
+
+/* Nav */
+.nav-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 12px;
+}
+
+.nav-links a {
+    font-size: 17px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links .active-link {
+    background-color: #e0e7ff;
+    color: #1e3a8a;
+}
+
+/* ----------------------------------------------------
+   CONTENIDO PRINCIPAL
+---------------------------------------------------- */
+.main-content {
+    margin: 30px auto;
+    padding: 30px 20px;
+    width: min(95%, 900px);
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Formulario agregar producto */
+.add-product-form {
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.add-product-form h3 {
+    margin: 0 0 15px 0;
+    color: #111827;
+    font-size: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Botones */
+.add-button {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.add-button:hover {
+    background-color: #15803d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.edit-button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.edit-button:hover {
+    background-color: #2563eb;
+}
+
+.delete-button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.delete-button:hover {
+    background-color: #dc2626;
+}
+
+.save-button {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.save-button:hover {
+    background-color: #15803d;
+}
+
+.cancel-button {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.cancel-button:hover {
+    background-color: #4b5563;
+}
+
+/* Headers tabla */
+.headers {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    width: 100%;
+    font-weight: 600;
+    padding: 5px 10px;
+    color: #475569;
+    letter-spacing: .3px;
+}
+
+/* ----------------------------------------------------
+   CARD DE PRODUCTO
+---------------------------------------------------- */
+.product-box {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    padding: 18px 16px;
+    margin: 8px 0;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: .2s ease;
+    align-items: center;
+}
+
+.product-box:hover {
+    background-color: #f4f6f8;
+    transform: scale(1.01);
+}
+
+/* Contenido del producto */
+.product-name {
+    font-weight: 600;
+    color: #111827;
+    font-size: 16px;
+}
+
+.product-category {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.product-price {
+    font-weight: 700;
+    color: #2563eb;
+    font-size: 16px;
+}
+
+/* Inputs y selects */
+.product-box input,
+.product-box select,
+.form-row input,
+.form-row select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-box input:focus,
+.product-box select:focus,
+.form-row input:focus,
+.form-row select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+    outline: none;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* ----------------------------------------------------
+   RESPONSIVE
+---------------------------------------------------- */
+@media (max-width: 768px) {
+    .product-box {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .headers {
+        display: none;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .action-buttons {
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
